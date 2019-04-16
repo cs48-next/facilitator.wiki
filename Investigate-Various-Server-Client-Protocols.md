@@ -1,0 +1,13 @@
+**TCP:** Transmission Control Protocol (TCP) specifies how data is exchanged over the internet by providing end-to-end communications that identify how it should be broken into packets, addressed, transmitted, routed and received at the destination. TCP/IP requires little central management, and it is designed to make networks reliable, with the ability to recover automatically from the failure of any device on the network.
+
+**UDP:** User Datagram Protocol is an alternative communications protocol to Transmission Control Protocol (TCP) used primarily for establishing low-latency and loss-tolerating connections between applications on the internet.
+
+**HTTP:** Hyper Text Transfer Protocol (HTTP) is the underlying protocol used by the World Wide Web and this protocol defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.
+
+**HTTPS:** Hypertext Transfer Protocol Secure (HTTPS) is an extension of the Hypertext Transfer Protocol (HTTP). It is used for secure communication over a computer network, and is widely used on the Internet. In HTTPS, the communication protocol is encrypted using Transport Layer Security (TLS), or, formerly, its predecessor, Secure Sockets Layer (SSL).
+
+**Token authentication:** A token is a piece of data that has no meaning or use on its own, but combined with the correct tokenization system, becomes a vital player in securing your application. Token based authentication works by ensuring that each request to a server is accompanied by a signed token which the server verifies for authenticity and only then responds to the request.
+
+**Sockets:** A socket is one endpoint of a two-way communication link between two programs running on the network. A socket is bound to a port number so that the TCP layer can identify the application that data is destined to be sent to.
+
+**Custom protocol on udp/tcp (UDP vs. TCP):**  TCP: Connection-oriented, TCP numbers each packet so they can be arranged in a sequence by the recipient, Slower, High reliability,  Packets are heavy because of overheads, Error checking and error recovery,   Acknowledgement sent by the recipient, Transfer method is a Stream, Has Congestion control, Applications are File transfer, email, web browsing. UDP: Connectionless, UDP sends the packets without numbering, Faster, Low Reliability, Lightweight packets with minimal headers, Error checking but no recovery. Corrupted packets are simply discarded and not requested again, No acknowledgement is sent, Transfer method is Individual packets, Does not have Congestion control, Applications are Video conferencing, gaming, broadcasts.
