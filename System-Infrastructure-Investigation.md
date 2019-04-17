@@ -25,7 +25,7 @@ In fact, any code that can respond to HTTP requests has the capability to run on
 
 As technology continues to evolve, so does web application architecture. One such trend is the use of and creation of service-oriented architecture.
 
-## Some of the general good practices are:
+## Good practices for efficient Infrastructure:
 
 * * Solves problems consistently and uniformly
 * * Is as simple as possible
