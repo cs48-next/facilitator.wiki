@@ -1,4 +1,4 @@
-* Web application architecture
+#Web application architecture
 Web application architecture defines the interactions between applications, middleware systems and databases to ensure multiple applications can work together.
 
 With web applications, you have the server vs. the client side. In essence, there are two programs running concurrently:
@@ -6,7 +6,7 @@ With web applications, you have the server vs. the client side. In essence, ther
 The code which lives in the browser and responds to user input
 The code which lives on the server and responds to HTTP requests
 
-** With server-side code, languages include:
+##With server-side code, languages include:
 
 * * Ruby on Rails
 * * PHP
@@ -17,7 +17,7 @@ The code which lives on the server and responds to HTTP requests
 
 In fact, any code that can respond to HTTP requests has the capability to run on a server.
 
-** With client-side code, languages used include:
+## With client-side code, languages used include:
 
 * * CSS
 * * Javascript
@@ -25,7 +25,7 @@ In fact, any code that can respond to HTTP requests has the capability to run on
 
 As technology continues to evolve, so does web application architecture. One such trend is the use of and creation of service-oriented architecture.
 
-Some of the general good practices are:
+##Some of the general good practices are:
 
 * * Solves problems consistently and uniformly
 * * Is as simple as possible
