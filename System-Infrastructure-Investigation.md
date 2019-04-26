@@ -38,4 +38,4 @@ As technology continues to evolve, so does web application architecture. One suc
 * * Scales out easily
 * * Allows for easy creation of known data
 * * Errors logged in a user-friendly way
-* * Automated deployments
+* * Automated deployments 
